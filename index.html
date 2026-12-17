@@ -1,537 +1,347 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<script>
-const CTA_LINK = "https://linkthem.net/?offer_id=1323&aff_id=181591";
-</script>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Bonuswaves reward program: work toward a $750 Costco gift card by completing 2–5 partner deals. Terms, eligibility and verification apply. Bonuswaves is independent and not affiliated with Costco." />
-<link rel="icon" href="data:," />
-<title>Bonuswaves — $750 Costco Gift Card Reward Program</title>
-<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f7">
+<title>Costco $750 Reward</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root {
-color-scheme: light dark;
---bg: #f3f6f9;
---surface: #ffffff;
---surface-2: #e5edf5;
---ink: #102b46;
---muted: #536579;
---line: #d2dce7;
---navy: #005daA;
---navy-2: #003b70;
---teal: #e31837;
---cta: #005daa;
---cta-hover: #004b8d;
---cta-ink: #ffffff;
---gold: #e31837;
---warn-bg: #fff1f2;
---warn-line: #e31837;
---warn-ink: #76202d;
---radius: 18px;
---shadow: 0 18px 40px rgba(7, 28, 48, 0.16);
+  --red: #005daa;
+  --red-dark: #003f7d;
+  --ink: #171717;
+  --muted: #666;
+  --line: #e7e7e7;
+  --background: #f7f7f7;
 }
-@media (prefers-color-scheme: dark) {
-:root {
---bg: #071a2d;
---surface: #102b46;
---surface-2: #183957;
---ink: #edf4fb;
---muted: #b5c8da;
---line: #294965;
---teal: #ff526b;
---cta: #1478c8;
---cta-hover: #258fe0;
---warn-bg: #3a1720;
---warn-line: #a93248;
---warn-ink: #ffdbe1;
---shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
 }
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) {
-html { scroll-behavior: auto; }
-* { transition: none !important; animation: none !important; }
-}
+
 body {
-margin: 0;
-background: var(--bg);
-color: var(--ink);
-font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-font-size: 17px;
-line-height: 1.55;
-padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  background: var(--background);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
 }
-h1, h2, h3 { font-family: "Archivo", "Public Sans", system-ui, sans-serif; line-height: 1.08; margin: 0; letter-spacing: -0.01em; }
-p { margin: 0; }
-a { color: var(--teal); }
-.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
-/* ---------- Header ---------- */
-.topbar {
-background: var(--navy-2);
-color: #eaf2f8;
+
+main {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+  padding: 32px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
-.topbar-inner {
-display: flex; align-items: center; justify-content: space-between; gap: 16px;
-padding: 14px 0;
+
+/* BRAND */
+.brand {
+  text-align: center;
 }
-.wordmark {
-font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.35rem; letter-spacing: -0.02em;
-color: #fff; text-decoration: none; display: inline-flex; align-items: baseline; gap: 2px;
-min-height: 36px; align-items: center;
+
+.brand img {
+  height: 75px;
+  max-width: 220px;
+  width: auto;
+  object-fit: contain;
 }
-.wordmark .wave { color: var(--gold); }
-.wordmark img { display: block; width: 154px; max-width: 38vw; height: auto; object-fit: contain; }
-.topbar-note { font-size: 0.85rem; color: #b9cbdd; text-align: right; }
-@media (max-width: 560px) { .topbar-note { display: none; } }
-/* ---------- Hero ---------- */
-.hero {
-background:
-radial-gradient(900px 480px at 85% -10%, rgba(227, 24, 55, 0.30), transparent 60%),
-linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 78%);
-color: #eef5fa;
-overflow: hidden;
-position: relative;
+
+/* HEADER */
+header h1 {
+  font-size: 29px;
+  line-height: 1.25;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: -.8px;
 }
-.hero-waves { position: absolute; inset: auto 0 0 0; width: 100%; height: 120px; opacity: 0.35; pointer-events: none; }
-.hero-grid {
-position: relative;
-display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center;
-padding: 56px 0 84px;
+
+header h1 span {
+  color: var(--red);
 }
-.pill {
-display: inline-flex; align-items: center; gap: 8px;
-background: rgba(242, 179, 61, 0.16); color: #ffb8c3;
-border: 1px solid rgba(242, 179, 61, 0.45);
-font-weight: 700; font-size: 0.88rem;
-padding: 7px 14px; border-radius: 999px;
+
+.sub {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.6;
 }
-.pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex: none; }
-.hero h1 { font-size: clamp(2.35rem, 6vw, 3.9rem); font-weight: 900; margin: 20px 0 18px; color: #fff; }
-.hero h1 .amount { color: var(--gold); white-space: nowrap; }
-.hero-sub { font-size: 1.14rem; color: #c9d9e8; max-width: 34rem; }
-.hero-sub strong { color: #fff; }
-.hero-cta-row { margin-top: 30px; }
-.cta-btn {
-display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-background: var(--cta); color: var(--cta-ink);
-font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.12rem;
-text-decoration: none; text-align: center;
-padding: 17px 32px; border-radius: 14px; min-height: 58px;
-box-shadow: 0 12px 28px rgba(0, 93, 170, 0.35);
-transition: background 0.15s ease, transform 0.15s ease;
+
+/* REWARD CARD */
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 215px;
+  padding: 27px 24px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #005daa, #003f7d 55%, #002c59);
+  box-shadow: 0 9px 25px rgba(0,0,0,.19);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+  color: white;
 }
-.cta-btn:hover { background: var(--cta-hover); }
-.cta-btn:active { transform: translateY(1px); }
-.cta-btn:focus-visible, a:focus-visible, summary:focus-visible {
-outline: 3px solid var(--gold); outline-offset: 3px;
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
 }
-.cta-btn svg { flex: none; }
-.cta-micro { margin-top: 14px; font-size: 0.92rem; color: #a9c0d6; }
-.cta-micro li { margin: 3px 0; }
-ul.ticks { list-style: none; padding: 0; margin: 14px 0 0; }
-ul.ticks li { padding-left: 28px; position: relative; }
-ul.ticks li::before {
-content: ""; position: absolute; left: 0; top: 0.28em;
-width: 18px; height: 18px; border-radius: 50%;
-background: rgba(0, 93, 170, 0.22);
-background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%23005daa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-background-size: 12px; background-position: center; background-repeat: no-repeat;
+
+.card::before {
+  width: 230px;
+  height: 230px;
+  top: -135px;
+  right: -65px;
 }
-/* Gift card visual (pure CSS, no Costco logo) */
-.card-stage { position: relative; padding-bottom: 34px; }
-.gift-card {
-position: relative; aspect-ratio: 1.586; border-radius: 22px; overflow: hidden;
-background: linear-gradient(135deg, #005daa 0%, #003b70 58%, #e31837 140%);
-box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
-padding: clamp(20px, 4vw, 34px);
-display: flex; flex-direction: column; justify-content: space-between;
-transform: rotate(-2deg);
+
+.card::after {
+  width: 180px;
+  height: 180px;
+  bottom: -125px;
+  left: -60px;
 }
-.gift-card::after {
-content: ""; position: absolute; inset: 0;
-background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.18) 48%, transparent 62%);
-pointer-events: none;
+
+.gift-icon img {
+  width: 200px;
+  height: 70px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
 }
-.gc-waves { position: absolute; right: -30px; bottom: -18px; width: 75%; opacity: 0.4; }
-.gc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: relative; z-index: 1; }
-.gc-brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: clamp(1.05rem, 2.6vw, 1.4rem); color: #fff; }
-.gc-brand .wave { color: var(--gold); }
-.gc-brand img { display: block; width: 112px; max-width: 28vw; height: auto; object-fit: contain; }
-.gc-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #d7e9f8; text-align: right; }
-.gc-chip {
-width: 52px; height: 38px; border-radius: 8px; position: relative; z-index: 1;
-background: linear-gradient(145deg, #e8f1fa, #b8cde2);
-box-shadow: inset 0 0 0 2px rgba(0, 59, 112, 0.25);
+
+.card .label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,.88);
 }
-.gc-chip::before, .gc-chip::after {
-content: ""; position: absolute; background: rgba(0, 59, 112, 0.35);
+
+.card .value {
+  font-size: 55px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -2px;
 }
-.gc-chip::before { left: 0; right: 0; top: 50%; height: 2px; }
-.gc-chip::after { top: 0; bottom: 0; left: 50%; width: 2px; }
-.gc-bottom { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.gc-amount { font-family: "Archivo", sans-serif; font-weight: 900; font-size: clamp(2.6rem, 7vw, 4.2rem); line-height: 0.95; color: #fff; }
-.gc-label { color: #dceafa; font-weight: 600; font-size: clamp(0.9rem, 2.4vw, 1.05rem); }
-.gc-note { font-size: 0.78rem; color: #b5cce2; }
-.before-card {
-position: relative; z-index: 2;
-margin: -6px 14px 0 auto; max-width: 340px;
-background: var(--surface); color: var(--ink);
-border: 1px solid var(--line); border-radius: var(--radius);
-box-shadow: var(--shadow); padding: 18px 20px;
+
+.card-footer {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,.85);
+  margin-top: 6px;
 }
-.before-card h2 { font-size: 1rem; font-weight: 800; margin-bottom: 8px; }
-.before-card ul { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; color: var(--muted); }
-.before-card li { padding: 5px 0 5px 26px; position: relative; }
-.before-card li::before {
-content: ""; position: absolute; left: 0; top: 0.5em;
-width: 16px; height: 16px; border-radius: 50%; background: var(--surface-2);
-background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%23005daa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-background-size: 11px; background-position: center; background-repeat: no-repeat;
+
+/* CTA */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 17px 20px;
+  border: none;
+  border-radius: 9px;
+  background: var(--red);
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  transition: .2s ease;
 }
-.before-card strong { color: var(--ink); }
-/* ---------- Sections ---------- */
-section { padding: 64px 0; }
-.section-head { max-width: 42rem; margin-bottom: 36px; }
-.section-head h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 800; margin-bottom: 12px; }
-.section-head p { color: var(--muted); font-size: 1.05rem; }
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; list-style: none; margin: 0; padding: 0; counter-reset: step; }
-.step {
-background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-padding: 24px 22px; position: relative;
+
+.btn:hover {
+  background: var(--red-dark);
+  transform: translateY(-2px);
 }
-.step-num {
-width: 44px; height: 44px; border-radius: 50%;
-background: var(--navy); color: var(--gold);
-font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.2rem;
-display: grid; place-items: center; margin-bottom: 16px;
+
+.btn:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
 }
-.step h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; }
-.step p { color: var(--muted); font-size: 0.98rem; }
-.step p strong { color: var(--ink); }
-.deals-band { background: var(--surface); border-block: 1px solid var(--line); }
-.deal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.deal {
-border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px;
-background: var(--bg);
+
+/* SECTIONS */
+section h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 13px;
+  letter-spacing: -.4px;
 }
-.deal-icon {
-width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center;
-background: var(--surface-2); color: var(--teal); margin-bottom: 16px;
+
+/* HOW IT WORKS */
+ol {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
-.deal h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 8px; }
-.deal p { color: var(--muted); font-size: 0.98rem; }
-.deal .example { margin-top: 12px; font-size: 0.9rem; color: var(--muted); }
-.deal .example strong { color: var(--ink); }
-.honest-box {
-margin-top: 22px; border: 1.5px solid var(--warn-line); background: var(--warn-bg);
-color: var(--warn-ink); border-radius: var(--radius); padding: 22px 24px;
-display: flex; gap: 16px; align-items: flex-start;
+
+ol li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 13px 14px;
+  font-size: 15px;
+  font-weight: 500;
 }
-.honest-box svg { flex: none; margin-top: 3px; }
-.honest-box h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
-.honest-box p { font-size: 0.98rem; }
-.honest-box p + p { margin-top: 8px; }
-.time-row {
-margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+
+ol li b {
+  flex: 0 0 29px;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: var(--red);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
 }
-.time-card {
-border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; background: var(--bg);
-}
-.time-card .big { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.9rem; color: var(--teal); line-height: 1; }
-.time-card h3 { font-size: 1rem; font-weight: 800; margin: 10px 0 6px; }
-.time-card p { color: var(--muted); font-size: 0.96rem; }
+
 /* FAQ */
-.faq-list { max-width: 820px; }
-details.faq {
-background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-margin-bottom: 12px; overflow: hidden;
-}
-details.faq summary {
-cursor: pointer; list-style: none; min-height: 56px;
-display: flex; align-items: center; justify-content: space-between; gap: 16px;
-padding: 16px 22px; font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.05rem;
-}
-details.faq summary::-webkit-details-marker { display: none; }
-details.faq summary .chev { flex: none; color: var(--teal); transition: transform 0.2s ease; }
-details.faq[open] summary .chev { transform: rotate(180deg); }
-details.faq .faq-body { padding: 0 22px 20px; color: var(--muted); }
-details.faq .faq-body strong { color: var(--ink); }
-/* Final CTA */
-.final-cta {
-background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 80%);
-color: #eef5fa; border-radius: 26px; padding: clamp(32px, 6vw, 56px);
-text-align: center; position: relative; overflow: hidden;
-}
-.final-cta h2 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); font-weight: 900; color: #fff; margin-bottom: 14px; }
-.final-cta h2 .amount { color: var(--gold); white-space: nowrap; }
-.final-cta p { color: #c9d9e8; max-width: 36rem; margin: 0 auto 28px; }
-.final-cta .cta-micro { color: #a9c0d6; }
-footer { padding: 40px 0 56px; color: var(--muted); font-size: 0.88rem; }
-footer .foot-brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.1rem; color: var(--ink); margin-bottom: 12px; }
-footer .foot-brand .wave { color: var(--gold); }
-footer .foot-brand img { display: block; width: 154px; max-width: 38vw; height: auto; object-fit: contain; }
-footer p { max-width: 56rem; margin-bottom: 10px; }
-/* Sticky mobile CTA */
-.sticky-cta {
-display: none;
-position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-background: color-mix(in srgb, var(--surface) 92%, transparent);
-backdrop-filter: blur(10px);
-border-top: 1px solid var(--line);
-padding: 12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-}
-.sticky-cta { transform: translateY(115%); transition: transform 0.25s ease; }
-.sticky-cta.visible { transform: translateY(0); }
-.sticky-cta .cta-btn { width: 100%; padding: 15px 20px; font-size: 1.05rem; }
-.sticky-cta .sticky-note { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
-/* Toast (only if CTA link placeholder not replaced yet) */
-.toast {
-position: fixed; left: 50%; bottom: 110px; transform: translate(-50%, 16px);
-background: var(--ink); color: var(--bg); font-weight: 600; font-size: 0.95rem;
-padding: 13px 20px; border-radius: 12px; box-shadow: var(--shadow);
-opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease;
-z-index: 60; max-width: calc(100vw - 40px); text-align: center;
-}
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
-@media (max-width: 900px) {
-.hero-grid { grid-template-columns: 1fr; gap: 40px; padding: 44px 0 72px; }
-.steps { grid-template-columns: 1fr 1fr; }
-.deal-grid { grid-template-columns: 1fr; }
-.before-card { margin-inline: auto; }
-}
-@media (max-width: 640px) {
-body { font-size: 16px; padding-bottom: calc(118px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
-.wrap { width: calc(100% - 36px); }
-section { padding: 48px 0; }
-.hero .cta-btn { width: 100%; }
-.pill { font-size: 0.8rem; padding: 6px 12px; }
-.steps { grid-template-columns: 1fr; }
-.time-row { grid-template-columns: 1fr; }
-.sticky-cta { display: block; }
-.gift-card { transform: none; }
-.honest-box { flex-direction: column; gap: 10px; }
+details {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
 }
 
-/* Demo activity indicator */
-.demo-activity {
-  display: inline-flex; align-items: center; gap: 9px;
-  padding: 7px 11px; border: 1px solid rgba(185,203,221,.28);
-  border-radius: 999px; background: rgba(255,255,255,.07);
-  color: #eaf2f8; font-size: .78rem; line-height: 1; white-space: nowrap;
+summary {
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
 }
-.demo-activity .live-dot { width: 7px; height: 7px; border-radius: 50%;
-  background: #e31837; box-shadow: 0 0 0 3px rgba(227,24,55,.16); flex: none; }
-.demo-activity strong { font-variant-numeric: tabular-nums; font-size: .9rem; }
-.demo-activity .demo-tag { color: #ffb8c3; font-size: .65rem; font-weight: 800;
-  letter-spacing: .07em; border: 1px solid rgba(227,24,55,.45);
-  border-radius: 4px; padding: 3px 4px; }
 
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "+";
+  font-size: 21px;
+  color: var(--red);
+}
+
+details[open] summary::after {
+  content: "−";
+}
+
+details p {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+@media (max-width: 380px) {
+  main {
+    padding: 25px 16px 35px;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  .card .value {
+    font-size: 49px;
+  }
+}
 </style>
+
+<script>
+window.va = window.va || function () {
+  (window.vaq = window.vaq || []).push(arguments);
+};
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
+
 <body>
-<header class="topbar">
-<div class="wrap topbar-inner">
-<a class="wordmark" href="#" aria-label="Bonuswaves home"><img src="https://i.ibb.co/yFn81RhD/waves-color.png" alt="BonusWaves"></a>
-<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
-</div>
-</header>
-<div class="hero">
-<svg class="hero-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-<path d="M0,70 C240,20 480,110 720,70 C960,30 1200,100 1440,55 L1440,120 L0,120 Z" fill="rgba(0,93,170,0.24)"/>
-<path d="M0,95 C260,55 520,120 780,90 C1040,60 1240,115 1440,85 L1440,120 L0,120 Z" fill="rgba(227,24,55,0.18)"/>
-</svg>
-<div class="wrap hero-grid">
-<div>
-<span class="pill"><span class="dot" aria-hidden="true"></span> Costco $750 reward program.</span>
-<h1>Claim Your <span class="amount">$750 Costco</span> gift card</h1>
-<p class="hero-sub">
-Bonuswaves is a rewards program that lets you earn a $750 Costco gift card.
-To get your gift, you&rsquo;ll need to <strong>complete 2&ndash;5 deals</strong> — things like app downloads and surveys—and claim the reward.
-</p>
-<div class="hero-cta-row">
-<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
-Continue to Next Step
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</a>
-<ul class="ticks cta-micro">
-<li>No student status required</li>
-<li>The reward will be sent via email.</li>
-<li>All information is kept secure and will not be shared with any third party.</li>
-</ul>
-</div>
-</div>
-<div class="card-stage">
-<div class="gift-card" role="img" aria-label="Illustration of a $750 Costco gift card reward from the Bonuswaves program">
-<svg class="gc-waves" viewBox="0 0 400 160" aria-hidden="true">
-<path d="M0,90 C70,40 140,130 210,85 C280,40 340,110 400,70" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="3"/>
-<path d="M0,120 C70,75 140,155 210,115 C280,75 340,140 400,105" fill="none" stroke="rgba(227,24,55,0.7)" stroke-width="3"/>
-</svg>
-<div class="gc-top">
-<span class="gc-brand"><img src="https://i.ibb.co/351cQXvS/waves.png" alt="BonusWaves"></span>
-<span class="gc-kind">Gift card<br />reward</span>
-</div>
-<div class="gc-chip" aria-hidden="true"></div>
-<div class="gc-bottom">
-<div>
-<div class="gc-amount">$750</div>
-<div class="gc-label">Costco gift card reward</div>
-</div>
-</div>
-</div>
-<div class="before-card">
-<h2>Before you start, know this</h2>
-<ul>
-<li><strong>2&ndash;5 deals</strong> to complete to qualify</li>
-<li><strong>10&ndash;20 minutes</strong> per deal, typically</li>
-<li>Enter your
-<strong>Real</strong> email</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
 <main>
-<section aria-labelledby="how-heading">
-<div class="wrap">
-<div class="section-head">
-<h2 id="how-heading">How it works</h2>
-<p>Four steps, no surprises. The deals are the work—that's how you can get your gift.</p>
-</div>
-<ol class="steps">
-<li class="step">
-<div class="step-num" aria-hidden="true">1</div>
-<h3>Continue to the next step</h3>
-<p>Tap <strong>Continue to Next Step</strong> to open the program page.</p>
-</li>
-<li class="step">
-<div class="step-num" aria-hidden="true">2</div>
-<h3>Enter your email</h3>
-<p>Use an email you actually check — your reward will be sent there.</p>
-</li>
-<li class="step">
-<div class="step-num" aria-hidden="true">3</div>
-<h3>Complete 2&ndash;5 deals</h3>
-<p>Complete 2–5 deals to unlock more rewards.</p>
-</li>
-<li class="step">
-<div class="step-num" aria-hidden="true">4</div>
-<h3>Claim your gift card</h3>
-<p>Once you finish the deals, you will receive your reward.</p>
-</li>
-</ol>
-</div>
-</section>
-<section aria-labelledby="faq-heading">
-<div class="wrap">
-<div class="section-head">
-<h2 id="faq-heading">Questions, answered straight</h2>
-<p>If you&rsquo;re deciding whether this is worth your time, these are the answers that matter.</p>
-</div>
-<div class="faq-list">
-<details class="faq">
-<summary>What are deals?
-<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</summary>
-<div class="faq-body"><p>Simple tasks like app downloads, surveys, or trial subscriptions. Each deal is straightforward and designed to be completed quickly.</p></div>
-</details>
-<details class="faq">
-<summary>How long does it take?
-<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</summary>
-<div class="faq-body"><p>Typically <strong>10&ndash;20 minutes per deal</strong>. In practice, most people spread the deals out.</p></div>
-</details>
-<details class="faq">
-<summary>Do I need to be a student?
-<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</summary>
-<div class="faq-body"><p><strong>No.</strong> Student status isn&rsquo;t required to take part in this reward program.</p></div>
-</details>
-<details class="faq">
-<summary>How many do I need?
-<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</summary>
-<div class="faq-body"><p><strong>Complete 2–5 deals</strong> to receive your reward. The more deals you complete, the faster you can receive your discount code.</p></div>
-</details>
-</div>
-</div>
-</section>
-<section aria-labelledby="final-heading" style="padding-top: 0;">
-<div class="wrap">
-<div class="final-cta">
-<h2 id="final-heading">Ready to get your  <span class="amount">$750 Costco gift card</span>?</h2>
-<p>A single button press stands between you and the reward.</p>
-<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
-Continue to Next Step
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</a>
-<p class="cta-micro">© 2026 BonusWaves. All Rights Reserved.</p>
-</div>
-</div>
-</section>
+
+  <div class="brand">
+    <img src="https://i.ibb.co/yFn81RhD/waves-color.png" alt="Costco logo">
+  </div>
+
+  <header>
+    <h1>Claim Your <span>$750</span> Costco Gift Card.</h1>
+    <p class="sub">
+      Discover great value at Costco, from everyday essentials and electronics to home goods and exclusive member favorites. Find something special for yourself or someone you love.
+    </p>
+  </header>
+
+  <section class="card" aria-label="Promotional reward preview">
+    <div class="gift-icon">
+      <img src="https://i.ibb.co/351cQXvS/waves.png" alt="Costco logo">
+    </div>
+    <span class="label">COSTCO GIFT CARD</span>
+    <span class="value">$750</span>
+    <span class="card-footer">ENJOY SHOPPING AT COSTCO</span>
+  </section>
+
+  <a class="btn"
+     href="https://giftclick.org/?offer_id=1323&aff_id=181591"
+     rel="noopener sponsored">
+    Continue to Next Step →
+  </a>
+
+  <section>
+    <h2>How It Works</h2>
+    <ol>
+      <li><b>1</b>Click "Continue to Next Step"</li>
+      <li><b>2</b>Enter your email</li>
+      <li><b>3</b>Complete 2 - 5 Deals to Unlock more rewards</li>
+      <li><b>4</b>Claim your GIFT Card</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>What are deals?</summary>
+      <p>Simple tasks like app downloads, surveys, or trial subscriptions. Each deal is straightforward and designed to be completed quickly.</p>
+    </details>
+
+    <details>
+      <summary>How many do I need?</summary>
+      <p>Complete 2-5 deals to receive your reward. The more deals you complete, the faster you can receive your discount code.</p>
+    </details>
+
+    <details>
+      <summary>How long do they take?</summary>
+      <p>Typically 10-20 minutes per deal. Most users complete all required deals within a few hours, spread across a day or two.</p>
+    </details>
+  </section>
+
 </main>
-<footer>
-<div class="wrap">
-<div class="foot-brand"><img src="https://i.ibb.co/yFn81RhD/waves-color.png" alt="BonusWaves"></div>
-</div>
-</footer>
-<div class="sticky-cta">
-<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
-Continue to Next Step
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</a>
-<p class="sticky-note">A single button press stands between you and the reward.</p>
-</div>
-<script>
-(function () {
-  // Reveal the sticky mobile CTA only after the hero CTA scrolls away.
-  var sticky = document.querySelector(".sticky-cta");
-  var heroCta = document.querySelector(".hero-cta-row");
-
-  if (sticky && heroCta && "IntersectionObserver" in window) {
-    new IntersectionObserver(function (entries) {
-      sticky.classList.toggle("visible", !entries[0].isIntersecting);
-    }, { rootMargin: "-40px 0px 0px 0px" }).observe(heroCta);
-  } else if (sticky) {
-    sticky.classList.add("visible");
-  }
-})();
-</script>
-
-<script>
-// Clearly labeled demo counter: illustrative only, not real visitor analytics.
-(function () {
-  function startDemoCounter() {
-    var countEl = document.getElementById("demo-visitor-count");
-    if (!countEl) return;
-
-    // Pick a fresh illustrative starting value on every page load.
-    var count = Math.floor(Math.random() * (1521 - 1450 + 1)) + 1450;
-    countEl.textContent = count.toLocaleString("en-US");
-    function updateDemoCount() {
-      var change = Math.floor(Math.random() * 5) + 1;
-      count += Math.random() < 0.5 ? -change : change;
-      count = Math.max(1450, Math.min(1525, count));
-      countEl.textContent = count.toLocaleString("en-US");
-      window.setTimeout(updateDemoCount, 3500 + Math.floor(Math.random() * 3500));
-    }
-
-    window.setTimeout(updateDemoCount, 4000);
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", startDemoCounter);
-  } else {
-    startDemoCounter();
-  }
-})();
-</script>
-
 </body>
 </html>
