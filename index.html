@@ -16,39 +16,39 @@ const CTA_LINK = "https://giftclick.org/?offer_id=1323&aff_id=181591";
 <style>
 :root {
 color-scheme: light dark;
---bg: #edf2f5;
+--bg: #f3f6f9;
 --surface: #ffffff;
---surface-2: #e3edf2;
---ink: #0b2239;
---muted: #46596b;
---line: #cfdde6;
---navy: #0a2a44;
---navy-2: #071c30;
---teal: #0c7a66;
---cta: #07804a;
---cta-hover: #066b3e;
+--surface-2: #e5edf5;
+--ink: #102b46;
+--muted: #536579;
+--line: #d2dce7;
+--navy: #005daA;
+--navy-2: #003b70;
+--teal: #e31837;
+--cta: #005daa;
+--cta-hover: #004b8d;
 --cta-ink: #ffffff;
---gold: #f2b33d;
---warn-bg: #fff4e0;
---warn-line: #e8b45a;
---warn-ink: #5c3d05;
+--gold: #e31837;
+--warn-bg: #fff1f2;
+--warn-line: #e31837;
+--warn-ink: #76202d;
 --radius: 18px;
 --shadow: 0 18px 40px rgba(7, 28, 48, 0.16);
 }
 @media (prefers-color-scheme: dark) {
 :root {
---bg: #07131f;
---surface: #0e2236;
---surface-2: #122c46;
---ink: #eaf2f8;
---muted: #a9bdce;
---line: #23405c;
---teal: #2fbf9f;
---cta: #0a9a58;
---cta-hover: #0bb367;
---warn-bg: #33260d;
---warn-line: #8a6a25;
---warn-ink: #f5d9a0;
+--bg: #071a2d;
+--surface: #102b46;
+--surface-2: #183957;
+--ink: #edf4fb;
+--muted: #b5c8da;
+--line: #294965;
+--teal: #ff526b;
+--cta: #1478c8;
+--cta-hover: #258fe0;
+--warn-bg: #3a1720;
+--warn-line: #a93248;
+--warn-ink: #ffdbe1;
 --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
 }
 }
@@ -91,7 +91,7 @@ min-height: 36px; align-items: center;
 /* ---------- Hero ---------- */
 .hero {
 background:
-radial-gradient(900px 480px at 85% -10%, rgba(12, 122, 102, 0.55), transparent 60%),
+radial-gradient(900px 480px at 85% -10%, rgba(227, 24, 55, 0.30), transparent 60%),
 linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 78%);
 color: #eef5fa;
 overflow: hidden;
@@ -105,7 +105,7 @@ padding: 56px 0 84px;
 }
 .pill {
 display: inline-flex; align-items: center; gap: 8px;
-background: rgba(242, 179, 61, 0.16); color: #ffd88a;
+background: rgba(242, 179, 61, 0.16); color: #ffb8c3;
 border: 1px solid rgba(242, 179, 61, 0.45);
 font-weight: 700; font-size: 0.88rem;
 padding: 7px 14px; border-radius: 999px;
@@ -122,7 +122,7 @@ background: var(--cta); color: var(--cta-ink);
 font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.12rem;
 text-decoration: none; text-align: center;
 padding: 17px 32px; border-radius: 14px; min-height: 58px;
-box-shadow: 0 12px 28px rgba(7, 128, 74, 0.4);
+box-shadow: 0 12px 28px rgba(0, 93, 170, 0.35);
 transition: background 0.15s ease, transform 0.15s ease;
 }
 .cta-btn:hover { background: var(--cta-hover); }
@@ -138,15 +138,15 @@ ul.ticks li { padding-left: 28px; position: relative; }
 ul.ticks li::before {
 content: ""; position: absolute; left: 0; top: 0.28em;
 width: 18px; height: 18px; border-radius: 50%;
-background: rgba(47, 191, 159, 0.25);
-background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%232fbf9f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+background: rgba(0, 93, 170, 0.22);
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%23005daa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 background-size: 12px; background-position: center; background-repeat: no-repeat;
 }
 /* Gift card visual (pure CSS, no Costco logo) */
 .card-stage { position: relative; padding-bottom: 34px; }
 .gift-card {
 position: relative; aspect-ratio: 1.586; border-radius: 22px; overflow: hidden;
-background: linear-gradient(135deg, #0e8a70 0%, #0a5c6e 45%, var(--navy) 100%);
+background: linear-gradient(135deg, #005daa 0%, #003b70 58%, #e31837 140%);
 box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
 padding: clamp(20px, 4vw, 34px);
 display: flex; flex-direction: column; justify-content: space-between;
@@ -161,21 +161,21 @@ pointer-events: none;
 .gc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: relative; z-index: 1; }
 .gc-brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: clamp(1.05rem, 2.6vw, 1.4rem); color: #fff; }
 .gc-brand .wave { color: var(--gold); }
-.gc-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #bfe6da; text-align: right; }
+.gc-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #d7e9f8; text-align: right; }
 .gc-chip {
 width: 52px; height: 38px; border-radius: 8px; position: relative; z-index: 1;
-background: linear-gradient(145deg, #f7cf7d, #d99a2b);
-box-shadow: inset 0 0 0 2px rgba(92, 61, 5, 0.35);
+background: linear-gradient(145deg, #e8f1fa, #b8cde2);
+box-shadow: inset 0 0 0 2px rgba(0, 59, 112, 0.25);
 }
 .gc-chip::before, .gc-chip::after {
-content: ""; position: absolute; background: rgba(92, 61, 5, 0.45);
+content: ""; position: absolute; background: rgba(0, 59, 112, 0.35);
 }
 .gc-chip::before { left: 0; right: 0; top: 50%; height: 2px; }
 .gc-chip::after { top: 0; bottom: 0; left: 50%; width: 2px; }
 .gc-bottom { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .gc-amount { font-family: "Archivo", sans-serif; font-weight: 900; font-size: clamp(2.6rem, 7vw, 4.2rem); line-height: 0.95; color: #fff; }
-.gc-label { color: #d7ece5; font-weight: 600; font-size: clamp(0.9rem, 2.4vw, 1.05rem); }
-.gc-note { font-size: 0.78rem; color: #9fc9bb; }
+.gc-label { color: #dceafa; font-weight: 600; font-size: clamp(0.9rem, 2.4vw, 1.05rem); }
+.gc-note { font-size: 0.78rem; color: #b5cce2; }
 .before-card {
 position: relative; z-index: 2;
 margin: -6px 14px 0 auto; max-width: 340px;
@@ -189,7 +189,7 @@ box-shadow: var(--shadow); padding: 18px 20px;
 .before-card li::before {
 content: ""; position: absolute; left: 0; top: 0.5em;
 width: 16px; height: 16px; border-radius: 50%; background: var(--surface-2);
-background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%230c7a66' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3.5' fill='none' stroke='%23005daa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 background-size: 11px; background-position: center; background-repeat: no-repeat;
 }
 .before-card strong { color: var(--ink); }
@@ -323,10 +323,10 @@ section { padding: 48px 0; }
   color: #eaf2f8; font-size: .78rem; line-height: 1; white-space: nowrap;
 }
 .demo-activity .live-dot { width: 7px; height: 7px; border-radius: 50%;
-  background: #42d39b; box-shadow: 0 0 0 3px rgba(66,211,155,.14); flex: none; }
+  background: #e31837; box-shadow: 0 0 0 3px rgba(227,24,55,.16); flex: none; }
 .demo-activity strong { font-variant-numeric: tabular-nums; font-size: .9rem; }
-.demo-activity .demo-tag { color: #ffd88a; font-size: .65rem; font-weight: 800;
-  letter-spacing: .07em; border: 1px solid rgba(242,179,61,.45);
+.demo-activity .demo-tag { color: #ffb8c3; font-size: .65rem; font-weight: 800;
+  letter-spacing: .07em; border: 1px solid rgba(227,24,55,.45);
   border-radius: 4px; padding: 3px 4px; }
 
 </style>
@@ -335,13 +335,13 @@ section { padding: 48px 0; }
 <header class="topbar">
 <div class="wrap topbar-inner">
 <a class="wordmark" href="#" aria-label="Bonuswaves home">Bonus<span class="wave">Waves</span></a>
-<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span><span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
+<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span><span </span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
 </div>
 </header>
 <div class="hero">
 <svg class="hero-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-<path d="M0,70 C240,20 480,110 720,70 C960,30 1200,100 1440,55 L1440,120 L0,120 Z" fill="rgba(47,191,159,0.25)"/>
-<path d="M0,95 C260,55 520,120 780,90 C1040,60 1240,115 1440,85 L1440,120 L0,120 Z" fill="rgba(242,179,61,0.18)"/>
+<path d="M0,70 C240,20 480,110 720,70 C960,30 1200,100 1440,55 L1440,120 L0,120 Z" fill="rgba(0,93,170,0.24)"/>
+<path d="M0,95 C260,55 520,120 780,90 C1040,60 1240,115 1440,85 L1440,120 L0,120 Z" fill="rgba(227,24,55,0.18)"/>
 </svg>
 <div class="wrap hero-grid">
 <div>
@@ -352,7 +352,7 @@ Bonuswaves is a rewards program that lets you earn a $750 Costco gift card.
 To get your gift, you&rsquo;ll need to <strong>complete 2&ndash;5 deals</strong> — things like app downloads and surveys—and claim the reward.
 </p>
 <div class="hero-cta-row">
-<a class="cta-btn" data-cta href="#ADD-YOUR-CTA-LINK-HERE">
+<a class="cta-btn" data-cta href="https://giftclick.org/?offer_id=1323&aff_id=181591">
 Continue to Next Step
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -367,7 +367,7 @@ Continue to Next Step
 <div class="gift-card" role="img" aria-label="Illustration of a $750 Costco gift card reward from the Bonuswaves program">
 <svg class="gc-waves" viewBox="0 0 400 160" aria-hidden="true">
 <path d="M0,90 C70,40 140,130 210,85 C280,40 340,110 400,70" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="3"/>
-<path d="M0,120 C70,75 140,155 210,115 C280,75 340,140 400,105" fill="none" stroke="rgba(242,179,61,0.7)" stroke-width="3"/>
+<path d="M0,120 C70,75 140,155 210,115 C280,75 340,140 400,105" fill="none" stroke="rgba(227,24,55,0.7)" stroke-width="3"/>
 </svg>
 <div class="gc-top">
 <span class="gc-brand">Bonus<span class="wave">waves</span></span>
@@ -478,13 +478,12 @@ Continue to Next Step
 </div>
 </footer>
 <div class="sticky-cta">
-<a class="cta-btn" data-cta href="#ADD-YOUR-CTA-LINK-HERE">
+<a class="cta-btn" data-cta href="https://giftclick.org/?offer_id=1323&aff_id=181591">
 Continue to Next Step
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <p class="sticky-note">A single button press stands between you and the reward.</p>
 </div>
-<div class="toast" id="cta-toast" role="status" aria-live="polite">CTA link not added yet — set CTA_LINK at the top of the code.</div>
 <script>
 (function () {
 // Preserve incoming utm_* parameters (e.g. from TikTok / Reels /
@@ -507,10 +506,7 @@ return url.toString();
 return CTA_LINK;
 }
 }
-var isPlaceholder = CTA_LINK.indexOf("#ADD-YOUR-CTA-LINK-HERE") !== -1;
-var finalUrl = isPlaceholder ? CTA_LINK : buildCtaUrl();
-var toast = document.getElementById("cta-toast");
-var toastTimer = null;
+var finalUrl = buildCtaUrl();
 // Reveal the sticky mobile CTA only after the hero CTA scrolls away,
 // so the two buttons never sit on screen together.
 var sticky = document.querySelector(".sticky-cta");
@@ -524,14 +520,6 @@ sticky.classList.add("visible");
 }
 document.querySelectorAll("[data-cta]").forEach(function (link) {
 link.setAttribute("href", finalUrl);
-if (isPlaceholder) {
-link.addEventListener("click", function (event) {
-event.preventDefault();
-toast.classList.add("show");
-clearTimeout(toastTimer);
-toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 3200);
-});
-}
 });
 })();
 </script>
