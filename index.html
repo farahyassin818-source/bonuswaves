@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>
-const CTA_LINK = "https://giftclick.org/?offer_id=1323&aff_id=181591";
+const CTA_LINK = "https://linkthem.net/?offer_id=1323&aff_id=181591";
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -335,7 +335,7 @@ section { padding: 48px 0; }
 <header class="topbar">
 <div class="wrap topbar-inner">
 <a class="wordmark" href="#" aria-label="Bonuswaves home">Bonus<span class="wave">Waves</span></a>
-<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span><span </span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
+<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
 </div>
 </header>
 <div class="hero">
@@ -352,7 +352,7 @@ Bonuswaves is a rewards program that lets you earn a $750 Costco gift card.
 To get your gift, you&rsquo;ll need to <strong>complete 2&ndash;5 deals</strong> — things like app downloads and surveys—and claim the reward.
 </p>
 <div class="hero-cta-row">
-<a class="cta-btn" data-cta href="https://giftclick.org/?offer_id=1323&aff_id=181591">
+<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
 Continue to Next Step
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -463,7 +463,7 @@ Continue to Next Step
 <div class="final-cta">
 <h2 id="final-heading">Ready to get your  <span class="amount">$750 Costco gift card</span>?</h2>
 <p>A single button press stands between you and the reward.</p>
-<a class="cta-btn" data-cta href="https://giftclick.org/?offer_id=1323&aff_id=181591">
+<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
 Continue to Next Step
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -478,7 +478,7 @@ Continue to Next Step
 </div>
 </footer>
 <div class="sticky-cta">
-<a class="cta-btn" data-cta href="https://giftclick.org/?offer_id=1323&aff_id=181591">
+<a class="cta-btn" href="https://linkthem.net/?offer_id=1323&aff_id=181591" target="_blank" rel="noopener noreferrer">
 Continue to Next Step
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -486,41 +486,17 @@ Continue to Next Step
 </div>
 <script>
 (function () {
-// Preserve incoming utm_* parameters (e.g. from TikTok / Reels /
-// Shorts bio links) by appending them to the CTA link, so zag can
-// see which platform each visitor came from.
-function buildCtaUrl() {
-var incoming = new URLSearchParams(window.location.search);
-var utm = new URLSearchParams();
-incoming.forEach(function (value, key) {
-if (key.toLowerCase().indexOf("utm_") === 0) utm.set(key, value);
-});
-if (!utm.toString()) return CTA_LINK;
-try {
-var url = new URL(CTA_LINK, window.location.href);
-utm.forEach(function (value, key) {
-if (!url.searchParams.has(key)) url.searchParams.set(key, value);
-});
-return url.toString();
-} catch (e) {
-return CTA_LINK;
-}
-}
-var finalUrl = buildCtaUrl();
-// Reveal the sticky mobile CTA only after the hero CTA scrolls away,
-// so the two buttons never sit on screen together.
-var sticky = document.querySelector(".sticky-cta");
-var heroCta = document.querySelector(".hero-cta-row");
-if (sticky && heroCta && "IntersectionObserver" in window) {
-new IntersectionObserver(function (entries) {
-sticky.classList.toggle("visible", !entries[0].isIntersecting);
-}, { rootMargin: "-40px 0px 0px 0px" }).observe(heroCta);
-} else if (sticky) {
-sticky.classList.add("visible");
-}
-document.querySelectorAll("[data-cta]").forEach(function (link) {
-link.setAttribute("href", finalUrl);
-});
+  // Reveal the sticky mobile CTA only after the hero CTA scrolls away.
+  var sticky = document.querySelector(".sticky-cta");
+  var heroCta = document.querySelector(".hero-cta-row");
+
+  if (sticky && heroCta && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle("visible", !entries[0].isIntersecting);
+    }, { rootMargin: "-40px 0px 0px 0px" }).observe(heroCta);
+  } else if (sticky) {
+    sticky.classList.add("visible");
+  }
 })();
 </script>
 
