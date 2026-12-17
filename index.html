@@ -86,6 +86,7 @@ color: #fff; text-decoration: none; display: inline-flex; align-items: baseline;
 min-height: 36px; align-items: center;
 }
 .wordmark .wave { color: var(--gold); }
+.wordmark img { display: block; width: 154px; max-width: 38vw; height: auto; object-fit: contain; }
 .topbar-note { font-size: 0.85rem; color: #b9cbdd; text-align: right; }
 @media (max-width: 560px) { .topbar-note { display: none; } }
 /* ---------- Hero ---------- */
@@ -161,6 +162,7 @@ pointer-events: none;
 .gc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: relative; z-index: 1; }
 .gc-brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: clamp(1.05rem, 2.6vw, 1.4rem); color: #fff; }
 .gc-brand .wave { color: var(--gold); }
+.gc-brand img { display: block; width: 112px; max-width: 28vw; height: auto; object-fit: contain; }
 .gc-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #d7e9f8; text-align: right; }
 .gc-chip {
 width: 52px; height: 38px; border-radius: 8px; position: relative; z-index: 1;
@@ -273,6 +275,7 @@ text-align: center; position: relative; overflow: hidden;
 footer { padding: 40px 0 56px; color: var(--muted); font-size: 0.88rem; }
 footer .foot-brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.1rem; color: var(--ink); margin-bottom: 12px; }
 footer .foot-brand .wave { color: var(--gold); }
+footer .foot-brand img { display: block; width: 154px; max-width: 38vw; height: auto; object-fit: contain; }
 footer p { max-width: 56rem; margin-bottom: 10px; }
 /* Sticky mobile CTA */
 .sticky-cta {
@@ -334,7 +337,7 @@ section { padding: 48px 0; }
 <body>
 <header class="topbar">
 <div class="wrap topbar-inner">
-<a class="wordmark" href="#" aria-label="Bonuswaves home">Bonus<span class="wave">Waves</span></a>
+<a class="wordmark" href="#" aria-label="Bonuswaves home"><img src="https://i.ibb.co/yFn81RhD/waves-color.png" alt="BonusWaves"></a>
 <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end"><div class="demo-activity" aria-label="Demo activity counter"><span class="live-dot" aria-hidden="true"></span><span><strong id="demo-visitor-count">1,487</strong> activity</span></div><p class="topbar-note">Costco $750 Gift Card</p></div>
 </div>
 </header>
@@ -370,7 +373,7 @@ Continue to Next Step
 <path d="M0,120 C70,75 140,155 210,115 C280,75 340,140 400,105" fill="none" stroke="rgba(227,24,55,0.7)" stroke-width="3"/>
 </svg>
 <div class="gc-top">
-<span class="gc-brand">Bonus<span class="wave">waves</span></span>
+<span class="gc-brand"><img src="https://i.ibb.co/351cQXvS/waves.png" alt="BonusWaves"></span>
 <span class="gc-kind">Gift card<br />reward</span>
 </div>
 <div class="gc-chip" aria-hidden="true"></div>
@@ -474,7 +477,7 @@ Continue to Next Step
 </main>
 <footer>
 <div class="wrap">
-<div class="foot-brand">Bonus<span class="wave">waves</span></div>
+<div class="foot-brand"><img src="https://i.ibb.co/yFn81RhD/waves-color.png" alt="BonusWaves"></div>
 </div>
 </footer>
 <div class="sticky-cta">
